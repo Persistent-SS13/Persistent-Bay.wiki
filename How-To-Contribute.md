@@ -1,3 +1,5 @@
+This guide is designed to help you make small changes to Persistence, even if you haven't written any code before! While it doesn't get into too much detail, it's a great starting point if you aren't sure where to begin. In this example, we're going to give the clown an extra bike horn, but you can go ahead and try with an idea of your own.
+
 ## Getting Set Up
 
 1. Make a GitHub account: https://github.com/join
