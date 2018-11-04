@@ -18,8 +18,8 @@ Congrats! You're all set up to contribute!
 5. Type the changes you want. Supply crates are a great starting point, they're located in https://github.com/Persistent-SS13/Persistent-Bay/tree/dev/code/datums/supplypacks
 6. Save your work (CTRL-S). Now that you have set `/obj/item/weapon/bikehorn = 2` in the clown's supply pack (operations.dm), the clown will get two bikehorns per crate. Time to commit our changes!
 7. In the lower left corner of GitHub Desktop, write a short message describing the individual change. Click the button that says Commit To...
-8. Click the Publish To GitHub button on the top bar to push your changes.
-9. Click https://github.com/Persistent-SS13/Persistent-Bay/compare/dev...rhicora:give-clown-extra-bikehorn (an example form for creating a Pull Request), but you should instead choose your fork as Head Fork and your new branch as its branch.
+8. In the Repository menu, click Push to send your changes back to GitHub.
+9. In the Branch menu, click Create Pull Request. You'll see a full comparison of your changes vs. official Persistence.
 10. Click the big green button to propose the code change!
 
 Don't worry, it gets much faster after you do it a few times. If you get stuck, just ping @Contributors in #code-discussion. We're happy to help you through.
