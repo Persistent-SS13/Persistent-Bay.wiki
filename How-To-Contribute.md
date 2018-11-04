@@ -18,7 +18,7 @@ Congrats! You're all set up to contribute!
 3. Name it something easily understandable, like `give-clown-extra-bikehorn`.
 4. Open the files you want to edit in some form of editor; it's up to you! Dream Maker itself works (double click persistentss13.dme), but we also recommend [Atom](https://atom.io/) or [Sublime Text](https://www.sublimetext.com/).
 5. Type the changes you want. Supply crates are a great starting point, they're located in https://github.com/Persistent-SS13/Persistent-Bay/tree/dev/code/datums/supplypacks
-6. Save your work (CTRL-S). Now that you have set `/obj/item/weapon/bikehorn = 2` in the clown's supply pack (operations.dm), the clown will get two bikehorns per crate. Time to commit our changes!
+6. Save your work (CTRL-S). Now that you have set `/obj/item/weapon/bikehorn = 2` in the clown's supply pack (assignments.dm), the clown will get two bikehorns per crate. Time to commit our changes!
 7. In the lower left corner of GitHub Desktop, write a short message describing the individual change. Click the button that says Commit To...
 8. In the Repository menu, click Push to send your changes back to GitHub.
 9. In the Branch menu, click Create Pull Request. You'll see a full comparison of your changes vs. official Persistence.
