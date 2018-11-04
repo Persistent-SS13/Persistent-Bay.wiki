@@ -1,4 +1,4 @@
-First steps: you'll only have to do these once, but be sure to do them exactly.
+## Getting Set Up
 
 1. Make a GitHub account: https://github.com/join
 2. Go to https://github.com/Persistent-SS13/Persistent-Bay and click the Fork button in the upper right. This creates your own personal copy of the code.
@@ -9,7 +9,7 @@ First steps: you'll only have to do these once, but be sure to do them exactly.
 
 Congrats! You're all set up to contribute!
 
-How to make a change:
+## Making Changes
 
 1. In GitHub Desktop, click the Repository menu and click Pull to get the latest Persistence.
 2. In that same menu, click New Branch to create a branch - a group of changes you're planning to make. 
